@@ -1,0 +1,383 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:chest"
+  },
+  "id": "hexcasting:patterns/spells/hexal_motes",
+  "name": "hexal.entry.motes",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexal.patterns.spells.motes.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.spells.motes.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexal.patterns.spells.motes.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe": "hexal:brainsweep/mediafied_storage",
+      "text": "guide.hexal.patterns.spells.motes.3.text",
+      "type": "hexcasting:brainsweep"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/bind",
+      "input": "guide.hexal.patterns.spells.motes.4.input",
+      "op_id": "hexal:mote/storage/bind",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.motes.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/bind/temp",
+      "input": "guide.hexal.patterns.spells.motes.5.input",
+      "op_id": "hexal:mote/storage/bind/temp",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.motes.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/contained_type/get",
+      "input": "",
+      "op_id": "hexal:mote/contained_type/get",
+      "output": "guide.hexal.patterns.spells.motes.6.output",
+      "text": "guide.hexal.patterns.spells.motes.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/contained/get",
+      "input": "guide.hexal.patterns.spells.motes.7.input",
+      "op_id": "hexal:mote/contained/get",
+      "output": "guide.hexal.patterns.spells.motes.7.output",
+      "text": "guide.hexal.patterns.spells.motes.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/remaining_capacity/get",
+      "input": "",
+      "op_id": "hexal:mote/storage/remaining_capacity/get",
+      "output": "guide.hexal.patterns.spells.motes.8.output",
+      "text": "guide.hexal.patterns.spells.motes.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/contains",
+      "input": "guide.hexal.patterns.spells.motes.9.input",
+      "op_id": "hexal:mote/storage/contains",
+      "output": "guide.hexal.patterns.spells.motes.9.output",
+      "text": "guide.hexal.patterns.spells.motes.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/make",
+      "input": "guide.hexal.patterns.spells.motes.10.input",
+      "op_id": "hexal:mote/make",
+      "output": "guide.hexal.patterns.spells.motes.10.output",
+      "text": "guide.hexal.patterns.spells.motes.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/return",
+      "input": "guide.hexal.patterns.spells.motes.11.input",
+      "op_id": "hexal:mote/return",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.motes.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "moreiotas:type/to_item",
+      "input": "guide.hexal.patterns.spells.motes.12.input",
+      "op_id": "moreiotas:type/to_item",
+      "output": "guide.hexal.patterns.spells.motes.12.output",
+      "text": "guide.hexal.patterns.spells.motes.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:abs",
+      "input": "guide.hexal.patterns.spells.motes.13.input",
+      "op_id": "hexcasting:abs",
+      "output": "guide.hexal.patterns.spells.motes.13.output",
+      "text": "guide.hexal.patterns.spells.motes.13.text",
+      "title": "guide.hexal.patterns.spells.motes.13.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:add",
+      "input": "guide.hexal.patterns.spells.motes.14.input",
+      "op_id": "hexcasting:add",
+      "output": "guide.hexal.patterns.spells.motes.14.output",
+      "text": "guide.hexal.patterns.spells.motes.14.text",
+      "title": "guide.hexal.patterns.spells.motes.14.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/combinable",
+      "input": "guide.hexal.patterns.spells.motes.15.input",
+      "op_id": "hexal:mote/combinable",
+      "output": "guide.hexal.patterns.spells.motes.15.output",
+      "text": "guide.hexal.patterns.spells.motes.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/split",
+      "input": "guide.hexal.patterns.spells.motes.16.input",
+      "op_id": "hexal:mote/split",
+      "output": "guide.hexal.patterns.spells.motes.16.output",
+      "text": "guide.hexal.patterns.spells.motes.16.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/get",
+      "input": "guide.hexal.patterns.spells.motes.17.input",
+      "op_id": "hexal:mote/storage/get",
+      "output": "guide.hexal.patterns.spells.motes.17.output",
+      "text": "guide.hexal.patterns.spells.motes.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/storage/set",
+      "input": "guide.hexal.patterns.spells.motes.18.input",
+      "op_id": "hexal:mote/storage/set",
+      "output": "guide.hexal.patterns.spells.motes.18.output",
+      "text": "guide.hexal.patterns.spells.motes.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/craft",
+      "input": "guide.hexal.patterns.spells.motes.19.input",
+      "op_id": "hexal:mote/craft",
+      "output": "guide.hexal.patterns.spells.motes.19.output",
+      "text": "guide.hexal.patterns.spells.motes.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_20",
+      "text": "guide.hexal.patterns.spells.motes.20.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/craft/preview",
+      "input": "guide.hexal.patterns.spells.motes.21.input",
+      "op_id": "hexal:mote/craft/preview",
+      "output": "guide.hexal.patterns.spells.motes.21.output",
+      "text": "guide.hexal.patterns.spells.motes.21.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/villager/level/get",
+      "input": "guide.hexal.patterns.spells.motes.22.input",
+      "op_id": "hexal:mote/villager/level/get",
+      "output": "guide.hexal.patterns.spells.motes.22.output",
+      "text": "guide.hexal.patterns.spells.motes.22.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/trade/get",
+      "input": "guide.hexal.patterns.spells.motes.23.input",
+      "op_id": "hexal:mote/trade/get",
+      "output": "guide.hexal.patterns.spells.motes.23.output",
+      "text": "guide.hexal.patterns.spells.motes.23.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_24",
+      "text": "guide.hexal.patterns.spells.motes.24.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/trade",
+      "input": "guide.hexal.patterns.spells.motes.25.input",
+      "op_id": "hexal:mote/trade",
+      "output": "guide.hexal.patterns.spells.motes.25.output",
+      "text": "guide.hexal.patterns.spells.motes.25.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_26",
+      "text": "guide.hexal.patterns.spells.motes.26.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_27",
+      "text": "guide.hexal.patterns.spells.motes.27.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:mote/use_on",
+      "input": "guide.hexal.patterns.spells.motes.28.input",
+      "op_id": "hexal:mote/use_on",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.motes.28.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 20,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

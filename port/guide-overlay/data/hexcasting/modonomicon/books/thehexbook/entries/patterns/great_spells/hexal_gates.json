@@ -1,0 +1,145 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:end_portal_frame"
+  },
+  "id": "hexcasting:patterns/great_spells/hexal_gates",
+  "name": "hexal.entry.gates",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexal.patterns.great_spells.gates.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.great_spells.gates.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexal.patterns.great_spells.gates.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/make",
+      "input": "guide.hexal.patterns.great_spells.gates.3.input",
+      "op_id": "hexal:gate/make",
+      "output": "guide.hexal.patterns.great_spells.gates.3.output",
+      "text": "guide.hexal.patterns.great_spells.gates.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/mark",
+      "input": "guide.hexal.patterns.great_spells.gates.4.input",
+      "op_id": "hexal:gate/mark",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.gates.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/unmark",
+      "input": "guide.hexal.patterns.great_spells.gates.5.input",
+      "op_id": "hexal:gate/unmark",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.gates.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:abs",
+      "input": "guide.hexal.patterns.great_spells.gates.6.input",
+      "op_id": "hexcasting:abs",
+      "output": "guide.hexal.patterns.great_spells.gates.6.output",
+      "text": "guide.hexal.patterns.great_spells.gates.6.text",
+      "title": "guide.hexal.patterns.great_spells.gates.6.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/mark/get",
+      "input": "guide.hexal.patterns.great_spells.gates.7.input",
+      "op_id": "hexal:gate/mark/get",
+      "output": "guide.hexal.patterns.great_spells.gates.7.output",
+      "text": "guide.hexal.patterns.great_spells.gates.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/close",
+      "input": "guide.hexal.patterns.great_spells.gates.8.input",
+      "op_id": "hexal:gate/close",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.gates.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:gate/closeable",
+      "input": "guide.hexal.patterns.great_spells.gates.9.input",
+      "op_id": "hexal:gate/closeable",
+      "output": "guide.hexal.patterns.great_spells.gates.9.output",
+      "text": "guide.hexal.patterns.great_spells.gates.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 16,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

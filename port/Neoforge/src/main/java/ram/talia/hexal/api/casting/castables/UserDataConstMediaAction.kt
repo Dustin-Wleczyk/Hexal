@@ -1,0 +1,52 @@
+package ram.talia.hexal.api.casting.castables
+
+import at.petrak.hexcasting.api.casting.castables.Action
+import at.petrak.hexcasting.api.casting.castables.ConstMediaAction
+import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
+import at.petrak.hexcasting.api.casting.eval.OperationResult
+import at.petrak.hexcasting.api.casting.eval.sideeffects.OperatorSideEffect
+import at.petrak.hexcasting.api.casting.eval.vm.CastingImage
+import at.petrak.hexcasting.api.casting.eval.vm.SpellContinuation
+import at.petrak.hexcasting.api.casting.iota.Iota
+import at.petrak.hexcasting.api.casting.mishaps.MishapNotEnoughArgs
+import at.petrak.hexcasting.api.casting.mishaps.MishapNotEnoughMedia
+import at.petrak.hexcasting.common.lib.hex.HexEvalSounds
+import java.util.UUID
+import at.petrak.hexcasting.api.utils.TreeList
+import ram.talia.hexal.HexalNative
+
+/**
+ * A SimpleOperator that always costs the same amount of media. Provides access to userData.
+ */
+interface UserDataConstMediaAction : Action {
+    val argc: Int
+    val mediaCost: Long
+        get() = 0
+
+    fun execute(args: List<Iota>, storage: UUID?, env: CastingEnvironment): List<Iota>
+
+    fun executeWithOpCount(args: List<Iota>, storage: UUID?, env: CastingEnvironment): ConstMediaAction.CostMediaActionResult {
+        val stack = this.execute(args, storage, env)
+        return ConstMediaAction.CostMediaActionResult(stack)
+    }
+
+    override fun operate(env: CastingEnvironment, image: CastingImage, continuation: SpellContinuation): OperationResult {
+        val stack = image.stack.toMutableList()
+
+        if (env.extractMedia(this.mediaCost, true) > 0) {
+            throw MishapNotEnoughMedia(this.mediaCost)
+        }
+        if (this.argc > stack.size)
+            throw MishapNotEnoughArgs(this.argc, stack.size)
+        val args = stack.takeLast(this.argc)
+        repeat(this.argc) { stack.removeLast() }
+        val storage = image.getComponent(HexalNative.TEMPORARY_STORAGE.get())
+        val result = executeWithOpCount(args, storage, env)
+        stack.addAll(result.resultStack)
+
+        val sideEffects = mutableListOf<OperatorSideEffect>(OperatorSideEffect.ConsumeMedia(this.mediaCost))
+
+        val image2 = image.copy(stack = TreeList.from(stack), opsConsumed = image.opsConsumed + result.opCount)
+        return OperationResult(image2, sideEffects, continuation, HexEvalSounds.NORMAL_EXECUTE.get())
+    }
+}

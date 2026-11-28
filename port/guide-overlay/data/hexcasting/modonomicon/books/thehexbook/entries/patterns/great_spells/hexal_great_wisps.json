@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:nether_star"
+  },
+  "id": "hexcasting:patterns/great_spells/hexal_great_wisps",
+  "name": "hexal.entry.great_wisps",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/consume",
+      "input": "guide.hexal.patterns.great_spells.great_wisps.0.input",
+      "op_id": "hexal:wisp/consume",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.great_wisps.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.great_spells.great_wisps.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/seon/set",
+      "input": "guide.hexal.patterns.great_spells.great_wisps.2.input",
+      "op_id": "hexal:wisp/seon/set",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.great_wisps.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/seon/get",
+      "input": "",
+      "op_id": "hexal:wisp/seon/get",
+      "output": "guide.hexal.patterns.great_spells.great_wisps.3.output",
+      "text": "guide.hexal.patterns.great_spells.great_wisps.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 15,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

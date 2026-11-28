@@ -1,0 +1,211 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:string"
+  },
+  "id": "hexcasting:patterns/spells/hexal_links",
+  "name": "hexal.entry.links",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexal.patterns.spells.links.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.spells.links.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link",
+      "input": "guide.hexal.patterns.spells.links.2.input",
+      "op_id": "hexal:link",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/others",
+      "input": "guide.hexal.patterns.spells.links.3.input",
+      "op_id": "hexal:link/others",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/unlink",
+      "input": "guide.hexal.patterns.spells.links.4.input",
+      "op_id": "hexal:link/unlink",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/unlink/others",
+      "input": "guide.hexal.patterns.spells.links.5.input",
+      "op_id": "hexal:link/unlink/others",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/get",
+      "input": "guide.hexal.patterns.spells.links.6.input",
+      "op_id": "hexal:link/get",
+      "output": "guide.hexal.patterns.spells.links.6.output",
+      "text": "guide.hexal.patterns.spells.links.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/get_index",
+      "input": "guide.hexal.patterns.spells.links.7.input",
+      "op_id": "hexal:link/get_index",
+      "output": "guide.hexal.patterns.spells.links.7.output",
+      "text": "guide.hexal.patterns.spells.links.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/num",
+      "input": "",
+      "op_id": "hexal:link/num",
+      "output": "guide.hexal.patterns.spells.links.8.output",
+      "text": "guide.hexal.patterns.spells.links.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/send",
+      "input": "guide.hexal.patterns.spells.links.9.input",
+      "op_id": "hexal:link/comm/send",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/read",
+      "input": "",
+      "op_id": "hexal:link/comm/read",
+      "output": "guide.hexal.patterns.spells.links.10.output",
+      "text": "guide.hexal.patterns.spells.links.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/num",
+      "input": "",
+      "op_id": "hexal:link/comm/num",
+      "output": "guide.hexal.patterns.spells.links.11.output",
+      "text": "guide.hexal.patterns.spells.links.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/clear",
+      "input": "",
+      "op_id": "hexal:link/comm/clear",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/open_transmit",
+      "input": "guide.hexal.patterns.spells.links.13.input",
+      "op_id": "hexal:link/comm/open_transmit",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:link/comm/close_transmit",
+      "input": "",
+      "op_id": "hexal:link/comm/close_transmit",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.links.14.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 18,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

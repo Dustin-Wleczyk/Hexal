@@ -1,0 +1,57 @@
+plugins { id 'hex.acceptance' }
+version = '0.3.1+26.3.1'
+sourceSets { upstreamCommon; upstreamForge; upstreamFabric }
+
+// Aggregate and detached packaging consume the same content-checked providers.
+def providerRepo = rootProject.file(providers.gradleProperty('hexLocalMaven').getOrElse('.local-maven'))
+def inputs = new groovy.json.JsonSlurper().parse(file('provider-lock.json'))
+repositories.maven {
+    url = providerRepo
+    metadataSources { artifact() }
+    content {
+        includeGroup 'org.hexcasting.addons.fixture'
+        includeModule 'maven.modrinth', 'geckolib'
+    }
+}
+inputs.each { input ->
+    def archive = new File(providerRepo, input.path)
+    def digest = java.security.MessageDigest.getInstance('SHA-256').digest(archive.bytes).encodeHex().toString()
+    if (digest != input.sha256) throw new GradleException("Unexpected Hexal provider artifact for ${input.coordinate}")
+    dependencies.add('compileOnly', input.coordinate)
+    dependencies.add('acceptanceCompileOnly', input.coordinate)
+    def provider = configurations.detachedConfiguration(dependencies.create(input.coordinate))
+    tasks.named('stageAcceptance') {
+        from(provider) { rename { input.runtimeName } }
+    }
+}
+
+// Keep numbered copies out of class and resource paths, which require names without spaces.
+tasks.withType(Jar).configureEach {
+    exclude('**/* *.class', 'assets/**/* *', 'data/**/* *', '* *.json')
+}
+
+evaluationDependsOn('Common')
+def commonSources = project('Common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['Neoforge/src/main/java'])
+    kotlin.setSrcDirs(['Neoforge/src/main/java'])
+    resources.setSrcDirs(['Common/src/main/resources', 'Neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hexal-platform'
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnly('com.klikli_dev:modonomicon-26.3-neoforge:2.23.1') { transitive = false }
+    compileOnlyApi project('Common')
+}
+neoForge.mods.named('hexal') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')

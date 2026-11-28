@@ -1,0 +1,8 @@
+{
+  "type": "hexal:freeze",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:packed_ice"
+  },
+  "result": "minecraft:blue_ice"
+}

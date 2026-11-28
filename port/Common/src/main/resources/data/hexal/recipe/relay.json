@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [" C ", "SSS", "SAS"],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "S": "hexcasting:slate_block",
+    "A": "minecraft:amethyst_block"
+  },
+  "result": {"id": "hexal:relay", "count": 1}
+}

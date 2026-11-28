@@ -1,0 +1,324 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:glowstone_dust"
+  },
+  "id": "hexcasting:patterns/spells/hexal_wisps",
+  "name": "hexal.entry.wisps",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexal.patterns.spells.wisps.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.spells.wisps.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/summon/projectile",
+      "input": "guide.hexal.patterns.spells.wisps.2.input",
+      "op_id": "hexal:wisp/summon/projectile",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexal.patterns.spells.wisps.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/summon/ticking",
+      "input": "guide.hexal.patterns.spells.wisps.4.input",
+      "op_id": "hexal:wisp/summon/ticking",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexal.patterns.spells.wisps.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/self",
+      "input": "",
+      "op_id": "hexal:wisp/self",
+      "output": "guide.hexal.patterns.spells.wisps.6.output",
+      "text": "guide.hexal.patterns.spells.wisps.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/media",
+      "input": "",
+      "op_id": "hexal:wisp/media",
+      "output": "guide.hexal.patterns.spells.wisps.7.output",
+      "text": "guide.hexal.patterns.spells.wisps.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/hex",
+      "input": "guide.hexal.patterns.spells.wisps.8.input",
+      "op_id": "hexal:wisp/hex",
+      "output": "guide.hexal.patterns.spells.wisps.8.output",
+      "text": "guide.hexal.patterns.spells.wisps.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/owner",
+      "input": "guide.hexal.patterns.spells.wisps.9.input",
+      "op_id": "hexal:wisp/owner",
+      "output": "guide.hexal.patterns.spells.wisps.9.output",
+      "text": "guide.hexal.patterns.spells.wisps.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/move/target/set",
+      "input": "guide.hexal.patterns.spells.wisps.10.input",
+      "op_id": "hexal:wisp/move/target/set",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/move/target/get",
+      "input": "",
+      "op_id": "hexal:wisp/move/target/get",
+      "output": "guide.hexal.patterns.spells.wisps.11.output",
+      "text": "guide.hexal.patterns.spells.wisps.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/move/speed/set",
+      "input": "guide.hexal.patterns.spells.wisps.12.input",
+      "op_id": "hexal:wisp/move/speed/set",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/move/speed/get",
+      "input": "",
+      "op_id": "hexal:wisp/move/speed/get",
+      "output": "guide.hexal.patterns.spells.wisps.13.output",
+      "text": "guide.hexal.patterns.spells.wisps.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/transfer/allow",
+      "input": "guide.hexal.patterns.spells.wisps.14.input",
+      "op_id": "hexal:wisp/transfer/allow",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/transfer/disallow",
+      "input": "guide.hexal.patterns.spells.wisps.15.input",
+      "op_id": "hexal:wisp/transfer/disallow",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/transfer/others/allow",
+      "input": "guide.hexal.patterns.spells.wisps.16.input",
+      "op_id": "hexal:wisp/transfer/others/allow",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.16.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/transfer/others/disallow",
+      "input": "guide.hexal.patterns.spells.wisps.17.input",
+      "op_id": "hexal:wisp/transfer/others/disallow",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:get_entity/wisp",
+      "input": "guide.hexal.patterns.spells.wisps.18.input",
+      "op_id": "hexal:get_entity/wisp",
+      "output": "guide.hexal.patterns.spells.wisps.18.output",
+      "text": "guide.hexal.patterns.spells.wisps.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:zone_entity/wisp",
+      "input": "guide.hexal.patterns.spells.wisps.19.input",
+      "op_id": "hexal:zone_entity/wisp",
+      "output": "guide.hexal.patterns.spells.wisps.19.output",
+      "text": "guide.hexal.patterns.spells.wisps.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:zone_entity/not_wisp",
+      "input": "guide.hexal.patterns.spells.wisps.20.input",
+      "op_id": "hexal:zone_entity/not_wisp",
+      "output": "guide.hexal.patterns.spells.wisps.20.output",
+      "text": "guide.hexal.patterns.spells.wisps.20.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/trigger/tick",
+      "input": "guide.hexal.patterns.spells.wisps.21.input",
+      "op_id": "hexal:wisp/trigger/tick",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.21.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/trigger/comm",
+      "input": "",
+      "op_id": "hexal:wisp/trigger/comm",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.22.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:wisp/trigger/move",
+      "input": "",
+      "op_id": "hexal:wisp/trigger/move",
+      "output": "",
+      "text": "guide.hexal.patterns.spells.wisps.23.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 14,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

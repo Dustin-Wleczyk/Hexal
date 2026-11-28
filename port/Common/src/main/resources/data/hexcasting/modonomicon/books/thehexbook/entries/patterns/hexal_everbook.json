@@ -1,0 +1,94 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:end_portal_frame"
+  },
+  "id": "hexcasting:patterns/hexal_everbook",
+  "name": "hexal.entry.everbook",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexal.patterns.everbook.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:everbook/read",
+      "input": "guide.hexal.patterns.everbook.1.input",
+      "op_id": "hexal:everbook/read",
+      "output": "",
+      "text": "guide.hexal.patterns.everbook.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:everbook/write",
+      "input": "guide.hexal.patterns.everbook.2.input",
+      "op_id": "hexal:everbook/write",
+      "output": "",
+      "text": "guide.hexal.patterns.everbook.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:everbook/delete",
+      "input": "guide.hexal.patterns.everbook.3.input",
+      "op_id": "hexal:everbook/delete",
+      "output": "",
+      "text": "guide.hexal.patterns.everbook.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:everbook/toggle_macro",
+      "input": "guide.hexal.patterns.everbook.4.input",
+      "op_id": "hexal:everbook/toggle_macro",
+      "output": "",
+      "text": "guide.hexal.patterns.everbook.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexal.patterns.everbook.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 16,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

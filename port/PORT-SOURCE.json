@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/FallingColors/Hexal.git",
+  "pinned_revision": "b0d90daa44ab278974dc735934b927478a6e84c7",
+  "original_notice_files": {
+    "LICENSE.txt": "f213de51a391384a7ad191d9444109bdc5ccc929dccf422914bac36377a5b80a"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexal-0.3.1+26.3.1.dev.sha256-a01c2525978e.jar",
+  "reference_rc3_sha256": "a01c2525978e67b3b9fde9e8d0ce87797db910e8bf74e2374db8a3567091c285",
+  "upstream_author_attribution": "talia-12 (2022)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

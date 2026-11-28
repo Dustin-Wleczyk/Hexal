@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="hexal_acceptance"
+version="1"
+displayName="Disposable Hexal mote storage Acceptance Fixture"
+[[dependencies.hexal_acceptance]]
+modId="hexal"
+type="required"
+versionRange="[0.3.1,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:clock"
+  },
+  "id": "hexcasting:patterns/great_spells/hexal_tick",
+  "name": "hexal.entry.tick",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexal:tick",
+      "input": "guide.hexal.patterns.great_spells.tick.0.input",
+      "op_id": "hexal:tick",
+      "output": "",
+      "text": "guide.hexal.patterns.great_spells.tick.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexal.patterns.great_spells.tick.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 14,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

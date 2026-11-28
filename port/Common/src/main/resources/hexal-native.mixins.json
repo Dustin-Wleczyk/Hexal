@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "ram.talia.hexal.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["VillagerPrices", "StaffTransmission", "LegacyHexalFocus"],
+  "injectors": { "defaultRequire": 1 }
+}

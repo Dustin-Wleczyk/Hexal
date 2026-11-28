@@ -1,0 +1,8 @@
+{
+  "values": [
+    "hexal:tick",
+    "hexal:gate/make",
+    "hexal:wisp/consume",
+    "hexal:wisp/seon/set"
+  ]
+}
