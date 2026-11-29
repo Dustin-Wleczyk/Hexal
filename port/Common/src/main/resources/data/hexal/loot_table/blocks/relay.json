@@ -1,8 +1,17 @@
 {
   "type": "minecraft:block",
-  "pools": [{
-    "rolls": 1,
-    "conditions": [{"condition": "minecraft:survives_explosion"}],
-    "entries": [{"type": "minecraft:item", "name": "hexal:relay"}]
-  }]
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hexal:relay"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
 }
