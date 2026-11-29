@@ -43,32 +43,73 @@ class BlockEntityMediafiedStorage(pos: BlockPos, val state: BlockState) : HexBlo
     private val _storedItems: MutableMap<Int, ItemRecord> = linkedMapOf()
     private val unreadableRecords = mutableListOf<CompoundTag>()
     private val reservedIndices = mutableSetOf<Int>()
+    val itemTransfer: MediafiedStorageItemTransfer by lazy(LazyThreadSafetyMode.NONE) { MediafiedStorageItemTransfer(this) }
+    internal var inventoryLayout = 0L
+        private set
+
     val storedItems: Map<Int, ItemRecord>
         get() = _storedItems
 
     fun removeStoredItem(index: Int) {
-        if (_storedItems.remove(index) == null) return
+        if (!removeInventoryRecord(index)) return
         if (_storedItems.isEmpty()) sync() else setChanged()
     }
 
     fun contains(index: Int) = storedItems.contains(index)
 
-    fun isFull(): Boolean = _storedItems.size + reservedIndices.size >= MoteConfig.maxRecordsInMediafiedStorage
+    fun isFull(): Boolean = availableInventoryRecords() == 0
+
+    internal fun availableInventoryRecords(): Int = min(
+        MoteConfig.maxRecordsInMediafiedStorage - _storedItems.size - reservedIndices.size,
+        Int.MAX_VALUE - currentItemIndex
+    ).coerceAtLeast(0)
+
+    internal fun removeInventoryRecord(index: Int): Boolean {
+        if (_storedItems.remove(index) == null) return false
+        inventoryLayout++
+        return true
+    }
+
+    internal fun addInventoryRecord(record: ItemRecord): Int {
+        check(availableInventoryRecords() > 0)
+        val index = currentItemIndex++
+        _storedItems[index] = record
+        inventoryLayout++
+        return index
+    }
+
+    internal data class InventorySnapshot(val nextIndex: Int, val records: Map<Int, Pair<ItemRecord, Long>>)
+
+    internal fun snapshotInventory() =
+        InventorySnapshot(currentItemIndex, _storedItems.mapValues { (_, record) -> record to record.count })
+
+    internal fun restoreInventory(snapshot: InventorySnapshot) {
+        currentItemIndex = snapshot.nextIndex
+        _storedItems.clear()
+        for ((index, value) in snapshot.records) {
+            val (record, count) = value
+            record.count = count
+            _storedItems[index] = record
+        }
+        inventoryLayout++
+    }
+
+    internal fun commitInventory(wasEmpty: Boolean) {
+        if (isRemoved) return
+        if (wasEmpty != storedItems.isEmpty()) sync() else setChanged()
+    }
 
     fun assignItem(itemRecord: ItemRecord): MediafiedItemManager.Index? =
         assignItems(listOf(itemRecord))?.single()
 
     fun assignItems(records: List<ItemRecord>): List<MediafiedItemManager.Index>? {
-        if (records.size > MoteConfig.maxRecordsInMediafiedStorage - _storedItems.size - reservedIndices.size
-            || records.size > Int.MAX_VALUE - currentItemIndex
+        if (records.size > availableInventoryRecords()
             || records.any { it.count <= 0 || it.toStack().isEmpty }
         ) return null
 
         val wasEmpty = _storedItems.isEmpty()
         val assigned = records.map { record ->
-            val index = currentItemIndex++
-            _storedItems[index] = record
-            MediafiedItemManager.Index(uuid, index)
+            MediafiedItemManager.Index(uuid, addInventoryRecord(record))
         }
         if (wasEmpty && assigned.isNotEmpty()) sync() else setChanged()
         return assigned
@@ -153,6 +194,7 @@ class BlockEntityMediafiedStorage(pos: BlockPos, val state: BlockState) : HexBlo
         val savedRecords = input.read(TAG_STORED, RECORD_TAGS)
         val savedUnreadable = input.read(TAG_UNREADABLE, RECORD_TAGS)
         if (savedRecords.isPresent || savedUnreadable.isPresent) {
+            inventoryLayout++
             _storedItems.clear()
             unreadableRecords.clear()
             reservedIndices.clear()
