@@ -4,6 +4,7 @@ import at.petrak.hexcasting.api.casting.asActionResult
 import at.petrak.hexcasting.api.casting.castables.ConstMediaAction
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
 import at.petrak.hexcasting.api.casting.iota.Iota
+import at.petrak.hexcasting.api.mod.HexConfig
 import ram.talia.hexal.api.getGate
 
 object OpCloseable : ConstMediaAction {
@@ -12,6 +13,7 @@ object OpCloseable : ConstMediaAction {
     override fun execute(args: List<Iota>, env: CastingEnvironment): List<Iota> {
         val gate = args.getGate(0, argc)
 
+        if (!HexConfig.server().canTeleportInThisDimension(env.world.dimension())) return false.asActionResult
         if (gate.isDrifting) {
             // always true for drifting gates since they don't even have a destination to check
             return true.asActionResult
@@ -19,7 +21,7 @@ object OpCloseable : ConstMediaAction {
             // check if destination is null (unloaded/missing entity anchor) or outside of world
             // subtract 0,1,0 because teleporting into bedrock floor is also invalid
             val targetPos = gate.getTargetPos(env.world) ?: return false.asActionResult
-            return env.isVecInWorld(targetPos.subtract(0.0, 1.0, 0.0)).asActionResult
+            return (env.isVecInWorld(targetPos) && env.isVecInWorld(targetPos.subtract(0.0, 1.0, 0.0))).asActionResult
         }
     }
 }
